@@ -6,7 +6,7 @@ LinkedIn project post with diagram and screenshots: https://lnkd.in/p/d5UxiWec
 
 ## Architecture diagram
 
-![AWS serverless cost optimisation architecture showing EventBridge Scheduler triggering Lambda to check EC2 and EBS snapshots, delete orphaned snapshots and log to CloudWatch](https://media.licdn.com/dms/image/v2/D5622AQFg0NEexQefyA/feedshare-shrink_800/B56Z9WV0PfKcAc-/0/1783859987728?e=2147483647&v=beta&t=PacHGGpJ6DO-AIbNcD_ly3OZxPm3UnV1PozN4St8Z2s)
+![AWS serverless cost optimisation architecture showing EventBridge Scheduler triggering Lambda to check EC2 and EBS snapshots, delete orphaned snapshots and log to CloudWatch](images/serverless-architecture.jpg)
 
 ## Problem
 When EC2 instances or EBS volumes are deleted, their snapshots can remain in the account. These orphaned snapshots continue to incur storage charges even though they are no longer needed.
